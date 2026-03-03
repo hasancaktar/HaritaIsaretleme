@@ -1,0 +1,119 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    { "type": "Feature", "properties": { "name": "Kadıköy", "province": "İstanbul" }, "geometry": { "type": "Polygon", "coordinates": [[[29.00,40.97],[29.10,40.97],[29.10,41.02],[29.00,41.02],[29.00,40.97]]] } },
+    { "type": "Feature", "properties": { "name": "Beşiktaş", "province": "İstanbul" }, "geometry": { "type": "Polygon", "coordinates": [[[28.97,41.04],[29.05,41.04],[29.05,41.10],[28.97,41.10],[28.97,41.04]]] } },
+    { "type": "Feature", "properties": { "name": "Üsküdar", "province": "İstanbul" }, "geometry": { "type": "Polygon", "coordinates": [[[29.02,41.00],[29.14,41.00],[29.14,41.08],[29.02,41.08],[29.02,41.00]]] } },
+    { "type": "Feature", "properties": { "name": "Fatih", "province": "İstanbul" }, "geometry": { "type": "Polygon", "coordinates": [[[28.88,41.00],[28.97,41.00],[28.97,41.08],[28.88,41.08],[28.88,41.00]]] } },
+    { "type": "Feature", "properties": { "name": "Bakırköy", "province": "İstanbul" }, "geometry": { "type": "Polygon", "coordinates": [[[28.82,40.96],[28.92,40.96],[28.92,41.01],[28.82,41.01],[28.82,40.96]]] } },
+    { "type": "Feature", "properties": { "name": "Beyoğlu", "province": "İstanbul" }, "geometry": { "type": "Polygon", "coordinates": [[[28.95,41.02],[29.01,41.02],[29.01,41.08],[28.95,41.08],[28.95,41.02]]] } },
+    { "type": "Feature", "properties": { "name": "Şişli", "province": "İstanbul" }, "geometry": { "type": "Polygon", "coordinates": [[[28.97,41.06],[29.04,41.06],[29.04,41.12],[28.97,41.12],[28.97,41.06]]] } },
+    { "type": "Feature", "properties": { "name": "Pendik", "province": "İstanbul" }, "geometry": { "type": "Polygon", "coordinates": [[[29.21,40.87],[29.36,40.87],[29.36,40.96],[29.21,40.96],[29.21,40.87]]] } },
+
+    { "type": "Feature", "properties": { "name": "Çankaya", "province": "Ankara" }, "geometry": { "type": "Polygon", "coordinates": [[[32.78,39.86],[32.92,39.86],[32.92,39.93],[32.78,39.93],[32.78,39.86]]] } },
+    { "type": "Feature", "properties": { "name": "Keçiören", "province": "Ankara" }, "geometry": { "type": "Polygon", "coordinates": [[[32.82,39.93],[32.97,39.93],[32.97,40.02],[32.82,40.02],[32.82,39.93]]] } },
+    { "type": "Feature", "properties": { "name": "Mamak", "province": "Ankara" }, "geometry": { "type": "Polygon", "coordinates": [[[32.93,39.88],[33.05,39.88],[33.05,39.97],[32.93,39.97],[32.93,39.88]]] } },
+    { "type": "Feature", "properties": { "name": "Altındağ", "province": "Ankara" }, "geometry": { "type": "Polygon", "coordinates": [[[32.83,39.93],[32.93,39.93],[32.93,40.00],[32.83,40.00],[32.83,39.93]]] } },
+    { "type": "Feature", "properties": { "name": "Etimesgut", "province": "Ankara" }, "geometry": { "type": "Polygon", "coordinates": [[[32.65,39.92],[32.80,39.92],[32.80,39.99],[32.65,39.99],[32.65,39.92]]] } },
+    { "type": "Feature", "properties": { "name": "Sincan", "province": "Ankara" }, "geometry": { "type": "Polygon", "coordinates": [[[32.55,39.93],[32.69,39.93],[32.69,40.02],[32.55,40.02],[32.55,39.93]]] } },
+
+    { "type": "Feature", "properties": { "name": "Konak", "province": "İzmir" }, "geometry": { "type": "Polygon", "coordinates": [[[27.09,38.38],[27.18,38.38],[27.18,38.46],[27.09,38.46],[27.09,38.38]]] } },
+    { "type": "Feature", "properties": { "name": "Karşıyaka", "province": "İzmir" }, "geometry": { "type": "Polygon", "coordinates": [[[27.07,38.44],[27.17,38.44],[27.17,38.53],[27.07,38.53],[27.07,38.44]]] } },
+    { "type": "Feature", "properties": { "name": "Bornova", "province": "İzmir" }, "geometry": { "type": "Polygon", "coordinates": [[[27.16,38.43],[27.28,38.43],[27.28,38.52],[27.16,38.52],[27.16,38.43]]] } },
+    { "type": "Feature", "properties": { "name": "Buca", "province": "İzmir" }, "geometry": { "type": "Polygon", "coordinates": [[[27.15,38.34],[27.26,38.34],[27.26,38.44],[27.15,38.44],[27.15,38.34]]] } },
+    { "type": "Feature", "properties": { "name": "Bayraklı", "province": "İzmir" }, "geometry": { "type": "Polygon", "coordinates": [[[27.13,38.44],[27.21,38.44],[27.21,38.50],[27.13,38.50],[27.13,38.44]]] } },
+    { "type": "Feature", "properties": { "name": "Gaziemir", "province": "İzmir" }, "geometry": { "type": "Polygon", "coordinates": [[[27.12,38.31],[27.22,38.31],[27.22,38.38],[27.12,38.38],[27.12,38.31]]] } },
+
+    { "type": "Feature", "properties": { "name": "Osmangazi", "province": "Bursa" }, "geometry": { "type": "Polygon", "coordinates": [[[28.99,40.16],[29.10,40.16],[29.10,40.23],[28.99,40.23],[28.99,40.16]]] } },
+    { "type": "Feature", "properties": { "name": "Nilüfer", "province": "Bursa" }, "geometry": { "type": "Polygon", "coordinates": [[[29.03,40.22],[29.18,40.22],[29.18,40.30],[29.03,40.30],[29.03,40.22]]] } },
+    { "type": "Feature", "properties": { "name": "Yıldırım", "province": "Bursa" }, "geometry": { "type": "Polygon", "coordinates": [[[29.10,40.17],[29.22,40.17],[29.22,40.24],[29.10,40.24],[29.10,40.17]]] } },
+    { "type": "Feature", "properties": { "name": "Mudanya", "province": "Bursa" }, "geometry": { "type": "Polygon", "coordinates": [[[28.83,40.32],[28.99,40.32],[28.99,40.40],[28.83,40.40],[28.83,40.32]]] } },
+
+    { "type": "Feature", "properties": { "name": "Muratpaşa", "province": "Antalya" }, "geometry": { "type": "Polygon", "coordinates": [[[30.67,36.86],[30.78,36.86],[30.78,36.93],[30.67,36.93],[30.67,36.86]]] } },
+    { "type": "Feature", "properties": { "name": "Kepez", "province": "Antalya" }, "geometry": { "type": "Polygon", "coordinates": [[[30.62,36.89],[30.77,36.89],[30.77,36.97],[30.62,36.97],[30.62,36.89]]] } },
+    { "type": "Feature", "properties": { "name": "Konyaaltı", "province": "Antalya" }, "geometry": { "type": "Polygon", "coordinates": [[[30.55,36.85],[30.69,36.85],[30.69,36.93],[30.55,36.93],[30.55,36.85]]] } },
+    { "type": "Feature", "properties": { "name": "Döşemealtı", "province": "Antalya" }, "geometry": { "type": "Polygon", "coordinates": [[[30.60,36.95],[30.75,36.95],[30.75,37.05],[30.60,37.05],[30.60,36.95]]] } },
+    { "type": "Feature", "properties": { "name": "Aksu", "province": "Antalya" }, "geometry": { "type": "Polygon", "coordinates": [[[30.77,36.86],[30.90,36.86],[30.90,36.96],[30.77,36.96],[30.77,36.86]]] } },
+
+    { "type": "Feature", "properties": { "name": "Selçuklu", "province": "Konya" }, "geometry": { "type": "Polygon", "coordinates": [[[32.44,37.89],[32.58,37.89],[32.58,37.98],[32.44,37.98],[32.44,37.89]]] } },
+    { "type": "Feature", "properties": { "name": "Meram", "province": "Konya" }, "geometry": { "type": "Polygon", "coordinates": [[[32.41,37.83],[32.52,37.83],[32.52,37.92],[32.41,37.92],[32.41,37.83]]] } },
+    { "type": "Feature", "properties": { "name": "Karatay", "province": "Konya" }, "geometry": { "type": "Polygon", "coordinates": [[[32.51,37.87],[32.64,37.87],[32.64,37.97],[32.51,37.97],[32.51,37.87]]] } },
+    { "type": "Feature", "properties": { "name": "Ereğli", "province": "Konya" }, "geometry": { "type": "Polygon", "coordinates": [[[34.02,37.51],[34.14,37.51],[34.14,37.60],[34.02,37.60],[34.02,37.51]]] } },
+
+    { "type": "Feature", "properties": { "name": "Seyhan", "province": "Adana" }, "geometry": { "type": "Polygon", "coordinates": [[[35.28,37.00],[35.40,37.00],[35.40,37.09],[35.28,37.09],[35.28,37.00]]] } },
+    { "type": "Feature", "properties": { "name": "Yüreğir", "province": "Adana" }, "geometry": { "type": "Polygon", "coordinates": [[[35.40,36.99],[35.54,36.99],[35.54,37.09],[35.40,37.09],[35.40,36.99]]] } },
+    { "type": "Feature", "properties": { "name": "Çukurova", "province": "Adana" }, "geometry": { "type": "Polygon", "coordinates": [[[35.32,37.05],[35.46,37.05],[35.46,37.15],[35.32,37.15],[35.32,37.05]]] } },
+    { "type": "Feature", "properties": { "name": "Sarıçam", "province": "Adana" }, "geometry": { "type": "Polygon", "coordinates": [[[35.18,37.05],[35.32,37.05],[35.32,37.16],[35.18,37.16],[35.18,37.05]]] } },
+
+    { "type": "Feature", "properties": { "name": "Şahinbey", "province": "Gaziantep" }, "geometry": { "type": "Polygon", "coordinates": [[[37.30,37.03],[37.45,37.03],[37.45,37.12],[37.30,37.12],[37.30,37.03]]] } },
+    { "type": "Feature", "properties": { "name": "Şehitkamil", "province": "Gaziantep" }, "geometry": { "type": "Polygon", "coordinates": [[[37.44,37.05],[37.58,37.05],[37.58,37.14],[37.44,37.14],[37.44,37.05]]] } },
+    { "type": "Feature", "properties": { "name": "Oğuzeli", "province": "Gaziantep" }, "geometry": { "type": "Polygon", "coordinates": [[[37.43,36.95],[37.56,36.95],[37.56,37.05],[37.43,37.05],[37.43,36.95]]] } },
+    { "type": "Feature", "properties": { "name": "İslahiye", "province": "Gaziantep" }, "geometry": { "type": "Polygon", "coordinates": [[[36.93,37.01],[37.07,37.01],[37.07,37.11],[36.93,37.11],[36.93,37.01]]] } },
+
+    { "type": "Feature", "properties": { "name": "Ortahisar", "province": "Trabzon" }, "geometry": { "type": "Polygon", "coordinates": [[[39.70,40.97],[39.82,40.97],[39.82,41.05],[39.70,41.05],[39.70,40.97]]] } },
+    { "type": "Feature", "properties": { "name": "Akçaabat", "province": "Trabzon" }, "geometry": { "type": "Polygon", "coordinates": [[[39.56,41.00],[39.72,41.00],[39.72,41.09],[39.56,41.09],[39.56,41.00]]] } },
+    { "type": "Feature", "properties": { "name": "Yomra", "province": "Trabzon" }, "geometry": { "type": "Polygon", "coordinates": [[[39.83,40.97],[39.96,40.97],[39.96,41.06],[39.83,41.06],[39.83,40.97]]] } },
+    { "type": "Feature", "properties": { "name": "Arsin", "province": "Trabzon" }, "geometry": { "type": "Polygon", "coordinates": [[[39.94,40.96],[40.08,40.96],[40.08,41.04],[39.94,41.04],[39.94,40.96]]] } },
+
+    { "type": "Feature", "properties": { "name": "Yakutiye", "province": "Erzurum" }, "geometry": { "type": "Polygon", "coordinates": [[[41.24,39.88],[41.38,39.88],[41.38,39.97],[41.24,39.97],[41.24,39.88]]] } },
+    { "type": "Feature", "properties": { "name": "Palandöken", "province": "Erzurum" }, "geometry": { "type": "Polygon", "coordinates": [[[41.18,39.84],[41.32,39.84],[41.32,39.92],[41.18,39.92],[41.18,39.84]]] } },
+    { "type": "Feature", "properties": { "name": "Aziziye", "province": "Erzurum" }, "geometry": { "type": "Polygon", "coordinates": [[[41.29,39.87],[41.46,39.87],[41.46,39.96],[41.29,39.96],[41.29,39.87]]] } },
+    { "type": "Feature", "properties": { "name": "Horasan", "province": "Erzurum" }, "geometry": { "type": "Polygon", "coordinates": [[[42.17,39.92],[42.31,39.92],[42.31,40.01],[42.17,40.01],[42.17,39.92]]] } },
+
+    { "type": "Feature", "properties": { "name": "Bağlar", "province": "Diyarbakır" }, "geometry": { "type": "Polygon", "coordinates": [[[40.16,37.90],[40.28,37.90],[40.28,37.98],[40.16,37.98],[40.16,37.90]]] } },
+    { "type": "Feature", "properties": { "name": "Kayapınar", "province": "Diyarbakır" }, "geometry": { "type": "Polygon", "coordinates": [[[40.10,37.89],[40.23,37.89],[40.23,37.98],[40.10,37.98],[40.10,37.89]]] } },
+    { "type": "Feature", "properties": { "name": "Sur", "province": "Diyarbakır" }, "geometry": { "type": "Polygon", "coordinates": [[[40.21,37.91],[40.34,37.91],[40.34,37.99],[40.21,37.99],[40.21,37.91]]] } },
+    { "type": "Feature", "properties": { "name": "Yenişehir", "province": "Diyarbakır" }, "geometry": { "type": "Polygon", "coordinates": [[[40.27,37.93],[40.40,37.93],[40.40,38.01],[40.27,38.01],[40.27,37.93]]] } },
+
+    { "type": "Feature", "properties": { "name": "İlkadım", "province": "Samsun" }, "geometry": { "type": "Polygon", "coordinates": [[[36.30,41.28],[36.43,41.28],[36.43,41.36],[36.30,41.36],[36.30,41.28]]] } },
+    { "type": "Feature", "properties": { "name": "Canik", "province": "Samsun" }, "geometry": { "type": "Polygon", "coordinates": [[[36.41,41.27],[36.55,41.27],[36.55,41.34],[36.41,41.34],[36.41,41.27]]] } },
+    { "type": "Feature", "properties": { "name": "Tekkeköy", "province": "Samsun" }, "geometry": { "type": "Polygon", "coordinates": [[[36.46,41.24],[36.58,41.24],[36.58,41.31],[36.46,41.31],[36.46,41.24]]] } },
+    { "type": "Feature", "properties": { "name": "Atakum", "province": "Samsun" }, "geometry": { "type": "Polygon", "coordinates": [[[36.18,41.28],[36.32,41.28],[36.32,41.37],[36.18,41.37],[36.18,41.28]]] } },
+
+    { "type": "Feature", "properties": { "name": "Kocasinan", "province": "Kayseri" }, "geometry": { "type": "Polygon", "coordinates": [[[35.44,38.72],[35.58,38.72],[35.58,38.81],[35.44,38.81],[35.44,38.72]]] } },
+    { "type": "Feature", "properties": { "name": "Melikgazi", "province": "Kayseri" }, "geometry": { "type": "Polygon", "coordinates": [[[35.33,38.69],[35.47,38.69],[35.47,38.79],[35.33,38.79],[35.33,38.69]]] } },
+    { "type": "Feature", "properties": { "name": "Talas", "province": "Kayseri" }, "geometry": { "type": "Polygon", "coordinates": [[[35.52,38.66],[35.65,38.66],[35.65,38.75],[35.52,38.75],[35.52,38.66]]] } },
+    { "type": "Feature", "properties": { "name": "Develi", "province": "Kayseri" }, "geometry": { "type": "Polygon", "coordinates": [[[35.46,38.35],[35.59,38.35],[35.59,38.44],[35.46,38.44],[35.46,38.35]]] } },
+
+    { "type": "Feature", "properties": { "name": "Yenişehir", "province": "Mersin" }, "geometry": { "type": "Polygon", "coordinates": [[[34.60,36.80],[34.74,36.80],[34.74,36.90],[34.60,36.90],[34.60,36.80]]] } },
+    { "type": "Feature", "properties": { "name": "Akdeniz", "province": "Mersin" }, "geometry": { "type": "Polygon", "coordinates": [[[34.50,36.79],[34.62,36.79],[34.62,36.89],[34.50,36.89],[34.50,36.79]]] } },
+    { "type": "Feature", "properties": { "name": "Toroslar", "province": "Mersin" }, "geometry": { "type": "Polygon", "coordinates": [[[34.38,36.79],[34.54,36.79],[34.54,36.92],[34.38,36.92],[34.38,36.79]]] } },
+    { "type": "Feature", "properties": { "name": "Mezitli", "province": "Mersin" }, "geometry": { "type": "Polygon", "coordinates": [[[34.72,36.77],[34.85,36.77],[34.85,36.87],[34.72,36.87],[34.72,36.77]]] } },
+
+    { "type": "Feature", "properties": { "name": "Odunpazarı", "province": "Eskişehir" }, "geometry": { "type": "Polygon", "coordinates": [[[30.50,39.77],[30.64,39.77],[30.64,39.86],[30.50,39.86],[30.50,39.77]]] } },
+    { "type": "Feature", "properties": { "name": "Tepebaşı", "province": "Eskişehir" }, "geometry": { "type": "Polygon", "coordinates": [[[30.41,39.76],[30.54,39.76],[30.54,39.85],[30.41,39.85],[30.41,39.76]]] } },
+    { "type": "Feature", "properties": { "name": "Sivrihisar", "province": "Eskişehir" }, "geometry": { "type": "Polygon", "coordinates": [[[31.49,39.45],[31.62,39.45],[31.62,39.56],[31.49,39.56],[31.49,39.45]]] } },
+    { "type": "Feature", "properties": { "name": "Mahmudiye", "province": "Eskişehir" }, "geometry": { "type": "Polygon", "coordinates": [[[30.45,39.69],[30.59,39.69],[30.59,39.79],[30.45,39.79],[30.45,39.69]]] } },
+
+    { "type": "Feature", "properties": { "name": "Adapazarı", "province": "Sakarya" }, "geometry": { "type": "Polygon", "coordinates": [[[30.38,40.77],[30.52,40.77],[30.52,40.86],[30.38,40.86],[30.38,40.77]]] } },
+    { "type": "Feature", "properties": { "name": "Serdivan", "province": "Sakarya" }, "geometry": { "type": "Polygon", "coordinates": [[[30.49,40.77],[30.63,40.77],[30.63,40.86],[30.49,40.86],[30.49,40.77]]] } },
+    { "type": "Feature", "properties": { "name": "Erenler", "province": "Sakarya" }, "geometry": { "type": "Polygon", "coordinates": [[[30.35,40.75],[30.50,40.75],[30.50,40.84],[30.35,40.84],[30.35,40.75]]] } },
+    { "type": "Feature", "properties": { "name": "Arifiye", "province": "Sakarya" }, "geometry": { "type": "Polygon", "coordinates": [[[30.54,40.76],[30.66,40.76],[30.66,40.84],[30.54,40.84],[30.54,40.76]]] } },
+
+    { "type": "Feature", "properties": { "name": "Menteşe", "province": "Muğla" }, "geometry": { "type": "Polygon", "coordinates": [[[28.33,37.20],[28.46,37.20],[28.46,37.28],[28.33,37.28],[28.33,37.20]]] } },
+    { "type": "Feature", "properties": { "name": "Bodrum", "province": "Muğla" }, "geometry": { "type": "Polygon", "coordinates": [[[27.42,37.03],[27.56,37.03],[27.56,37.12],[27.42,37.12],[27.42,37.03]]] } },
+    { "type": "Feature", "properties": { "name": "Marmaris", "province": "Muğla" }, "geometry": { "type": "Polygon", "coordinates": [[[28.26,36.85],[28.39,36.85],[28.39,36.94],[28.26,36.94],[28.26,36.85]]] } },
+    { "type": "Feature", "properties": { "name": "Fethiye", "province": "Muğla" }, "geometry": { "type": "Polygon", "coordinates": [[[29.09,36.64],[29.21,36.64],[29.21,36.73],[29.09,36.73],[29.09,36.64]]] } },
+    { "type": "Feature", "properties": { "name": "Milas", "province": "Muğla" }, "geometry": { "type": "Polygon", "coordinates": [[[27.77,37.31],[27.90,37.31],[27.90,37.39],[27.77,37.39],[27.77,37.31]]] } },
+
+    { "type": "Feature", "properties": { "name": "Pamukkale", "province": "Denizli" }, "geometry": { "type": "Polygon", "coordinates": [[[29.07,37.91],[29.20,37.91],[29.20,38.00],[29.07,38.00],[29.07,37.91]]] } },
+    { "type": "Feature", "properties": { "name": "Merkezefendi", "province": "Denizli" }, "geometry": { "type": "Polygon", "coordinates": [[[29.07,37.77],[29.19,37.77],[29.19,37.86],[29.07,37.86],[29.07,37.77]]] } },
+    { "type": "Feature", "properties": { "name": "Sarayköy", "province": "Denizli" }, "geometry": { "type": "Polygon", "coordinates": [[[28.90,37.91],[29.03,37.91],[29.03,38.01],[28.90,38.01],[28.90,37.91]]] } },
+    { "type": "Feature", "properties": { "name": "Honaz", "province": "Denizli" }, "geometry": { "type": "Polygon", "coordinates": [[[29.24,37.73],[29.37,37.73],[29.37,37.83],[29.24,37.83],[29.24,37.73]]] } },
+
+    { "type": "Feature", "properties": { "name": "Eyyübiye", "province": "Şanlıurfa" }, "geometry": { "type": "Polygon", "coordinates": [[[38.78,37.14],[38.92,37.14],[38.92,37.23],[38.78,37.23],[38.78,37.14]]] } },
+    { "type": "Feature", "properties": { "name": "Haliliye", "province": "Şanlıurfa" }, "geometry": { "type": "Polygon", "coordinates": [[[38.91,37.14],[39.05,37.14],[39.05,37.24],[38.91,37.24],[38.91,37.14]]] } },
+    { "type": "Feature", "properties": { "name": "Karaköprü", "province": "Şanlıurfa" }, "geometry": { "type": "Polygon", "coordinates": [[[38.67,37.19],[38.81,37.19],[38.81,37.28],[38.67,37.28],[38.67,37.19]]] } },
+    { "type": "Feature", "properties": { "name": "Bozova", "province": "Şanlıurfa" }, "geometry": { "type": "Polygon", "coordinates": [[[38.52,37.37],[38.65,37.37],[38.65,37.47],[38.52,37.47],[38.52,37.37]]] } },
+
+    { "type": "Feature", "properties": { "name": "Antakya", "province": "Hatay" }, "geometry": { "type": "Polygon", "coordinates": [[[36.09,36.15],[36.22,36.15],[36.22,36.25],[36.09,36.25],[36.09,36.15]]] } },
+    { "type": "Feature", "properties": { "name": "İskenderun", "province": "Hatay" }, "geometry": { "type": "Polygon", "coordinates": [[[36.10,36.53],[36.24,36.53],[36.24,36.63],[36.10,36.63],[36.10,36.53]]] } },
+    { "type": "Feature", "properties": { "name": "Dörtyol", "province": "Hatay" }, "geometry": { "type": "Polygon", "coordinates": [[[36.14,36.79],[36.28,36.79],[36.28,36.89],[36.14,36.89],[36.14,36.79]]] } },
+    { "type": "Feature", "properties": { "name": "Kırıkhan", "province": "Hatay" }, "geometry": { "type": "Polygon", "coordinates": [[[36.28,36.44],[36.43,36.44],[36.43,36.54],[36.28,36.54],[36.28,36.44]]] } },
+
+    { "type": "Feature", "properties": { "name": "İzmit", "province": "Kocaeli" }, "geometry": { "type": "Polygon", "coordinates": [[[29.87,40.76],[30.00,40.76],[30.00,40.85],[29.87,40.85],[29.87,40.76]]] } },
+    { "type": "Feature", "properties": { "name": "Başiskele", "province": "Kocaeli" }, "geometry": { "type": "Polygon", "coordinates": [[[29.78,40.75],[29.90,40.75],[29.90,40.83],[29.78,40.83],[29.78,40.75]]] } },
+    { "type": "Feature", "properties": { "name": "Gebze", "province": "Kocaeli" }, "geometry": { "type": "Polygon", "coordinates": [[[29.43,40.79],[29.58,40.79],[29.58,40.87],[29.43,40.87],[29.43,40.79]]] } },
+    { "type": "Feature", "properties": { "name": "Darıca", "province": "Kocaeli" }, "geometry": { "type": "Polygon", "coordinates": [[[29.35,40.77],[29.48,40.77],[29.48,40.84],[29.35,40.84],[29.35,40.77]]] } }
+  ]
+}
